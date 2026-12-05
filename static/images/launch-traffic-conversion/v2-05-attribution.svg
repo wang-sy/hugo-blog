@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+<title id="t">一条贯穿的标识，与五段断裂的标识</title>
+<desc>这次的做法是广告点击、落地页、注册、首次使用、付费各自记录 click_id、anonymous_id、user_id、workspace_id、invoice_id，互不连通。应该做的是同一个 click_id 贯穿五段并写入每张事件表。</desc>
+<rect width="1200" height="720" fill="#FBF9F5"/>
+
+<text x="70" y="72" font-family="Georgia,'Songti SC',serif" font-size="30" font-weight="700" fill="#16120E">断在哪里，就连在哪里</text>
+<text x="70" y="104" font-family="'PingFang SC',-apple-system,Helvetica,sans-serif" font-size="15" fill="#6B6259">同一条链路，两种记录方式。差别不在工具，在有没有约定一个贯穿的标识。</text>
+<path d="M70 128 L1130 128" stroke="#D8D1C5" stroke-width="1"/>
+
+<text x="70" y="170" font-family="'PingFang SC',-apple-system,Helvetica,sans-serif" font-size="14" fill="#8A8175" letter-spacing="1">这次的做法</text>
+
+<g font-family="'PingFang SC',-apple-system,Helvetica,sans-serif" font-size="15" fill="#16120E" text-anchor="middle">
+<rect x="90" y="190" width="170" height="50" rx="2" fill="#F2ECE2" stroke="#C6BAA8" stroke-width="1"/>
+<text x="175" y="221">广告点击</text>
+<rect x="310" y="190" width="170" height="50" rx="2" fill="#F2ECE2" stroke="#C6BAA8" stroke-width="1"/>
+<text x="395" y="221">落地页</text>
+<rect x="530" y="190" width="170" height="50" rx="2" fill="#F2ECE2" stroke="#C6BAA8" stroke-width="1"/>
+<text x="615" y="221">注册</text>
+<rect x="750" y="190" width="170" height="50" rx="2" fill="#F2ECE2" stroke="#C6BAA8" stroke-width="1"/>
+<text x="835" y="221">首次使用</text>
+<rect x="970" y="190" width="160" height="50" rx="2" fill="#F2ECE2" stroke="#C6BAA8" stroke-width="1"/>
+<text x="1050" y="221">付费</text>
+</g>
+
+<g stroke="#C6BAA8" stroke-width="1.4" stroke-dasharray="4 6">
+<path d="M262 215 L306 215"/>
+<path d="M482 215 L526 215"/>
+<path d="M702 215 L746 215"/>
+<path d="M922 215 L966 215"/>
+</g>
+
+<g font-family="Georgia,serif" font-size="12" fill="#B3352B" text-anchor="middle">
+<text x="175" y="262">click_id</text>
+<text x="395" y="262">anonymous_id</text>
+<text x="615" y="262">user_id</text>
+<text x="835" y="262">workspace_id</text>
+<text x="1050" y="262">invoice_id</text>
+</g>
+<text x="70" y="292" font-family="'PingFang SC',-apple-system,Helvetica,sans-serif" font-size="14" fill="#B3352B">五个标识之间没有约定映射。跨段只能靠“时间看起来差不多”去猜。</text>
+
+<path d="M70 318 L1130 318" stroke="#E8E1D5" stroke-width="1"/>
+
+<text x="70" y="356" font-family="'PingFang SC',-apple-system,Helvetica,sans-serif" font-size="14" fill="#3F6B5A" letter-spacing="1">应该做的</text>
+
+<g font-family="'PingFang SC',-apple-system,Helvetica,sans-serif" font-size="15" fill="#16120E" text-anchor="middle">
+<rect x="90" y="376" width="170" height="50" rx="2" fill="#FBF9F5" stroke="#3F6B5A" stroke-width="1.2"/>
+<text x="175" y="407">广告点击</text>
+<rect x="310" y="376" width="170" height="50" rx="2" fill="#FBF9F5" stroke="#3F6B5A" stroke-width="1.2"/>
+<text x="395" y="407">落地页</text>
+<rect x="530" y="376" width="170" height="50" rx="2" fill="#FBF9F5" stroke="#3F6B5A" stroke-width="1.2"/>
+<text x="615" y="407">注册</text>
+<rect x="750" y="376" width="170" height="50" rx="2" fill="#FBF9F5" stroke="#3F6B5A" stroke-width="1.2"/>
+<text x="835" y="407">首次使用</text>
+<rect x="970" y="376" width="160" height="50" rx="2" fill="#FBF9F5" stroke="#3F6B5A" stroke-width="1.2"/>
+<text x="1050" y="407">付费</text>
+</g>
+
+<g stroke="#3F6B5A" stroke-width="2.2">
+<path d="M262 401 L306 401"/>
+<path d="M482 401 L526 401"/>
+<path d="M702 401 L746 401"/>
+<path d="M922 401 L966 401"/>
+</g>
+
+<rect x="90" y="446" width="1040" height="30" fill="#3F6B5A"/>
+<text x="610" y="466" font-family="'PingFang SC',-apple-system,Helvetica,sans-serif" font-size="14" fill="#FBF9F5" text-anchor="middle">同一个 click_id，从第一段写到第五段，落在每一张事件表里</text>
+
+<path d="M70 502 L1130 502" stroke="#D8D1C5" stroke-width="1"/>
+
+<text x="70" y="536" font-family="'PingFang SC',-apple-system,Helvetica,sans-serif" font-size="16" fill="#16120E">三件事，都不依赖预算：</text>
+<text x="70" y="566" font-family="'PingFang SC',-apple-system,Helvetica,sans-serif" font-size="15" fill="#3A332C">一　落地页把来源参数持久化进 cookie，注册时随表单提交，而不是只在首屏读一次。</text>
+<text x="70" y="596" font-family="'PingFang SC',-apple-system,Helvetica,sans-serif" font-size="15" fill="#3A332C">二　注册时把首触来源写进用户主记录，此后每笔消费都带这个字段，不再从会话现取。</text>
+<text x="70" y="626" font-family="'PingFang SC',-apple-system,Helvetica,sans-serif" font-size="15" fill="#3A332C">三　一源一链。二百位 KOL 共用一条链接省下的执行成本，抵不过失去的判断力。</text>
+
+<path d="M70 652 L1130 652" stroke="#D8D1C5" stroke-width="1"/>
+<text x="70" y="684" font-family="Georgia,'Songti SC',serif" font-size="17" fill="#B3352B">代价很具体：想回答“哪个博主值得续约”，我们至今答不出来。</text>
+</svg>
